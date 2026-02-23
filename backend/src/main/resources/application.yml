@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: task-tracker
+  profiles:
+    active: dev
+  jpa:
+    open-in-view: false
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.tasktracker: DEBUG
